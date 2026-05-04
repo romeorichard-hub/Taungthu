@@ -1,0 +1,6 @@
+{
+  "name": "Lingo Assistant",
+  "description": "A polite Burmese AI Assistant with voice integration and text-to-speech capabilities.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
